@@ -1,5 +1,4 @@
 # Cricket Performance & Salary Analysis (2015–2024)
-
 This project analyzes cricket players' performance over a 10-year period (2015–2024). 
 It evaluates runs scored, salary growth, playing hours, and the relationship between salary and performance.
 
