@@ -3,9 +3,9 @@ This project analyzes cricket players' performance over a 10-year period (2015â€
 It evaluates runs scored, salary growth, playing hours, and the relationship between salary and performance.
 
 Technologies Used:
-Python
-NumPy
-Matplotlib
+Python,
+NumPy,
+Matplotlib,
 Jupyter Notebook
 
 Analysis Includes:
